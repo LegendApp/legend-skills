@@ -1,6 +1,6 @@
 ---
 name: legend-list-best-practices
-description: "Implement or audit @legendapp/list usage, including recycling, measurement, invalidation, and scroll anchoring."
+description: "Use when building, auditing, or fixing @legendapp/list (LegendList) code, or a LegendList blanks, jumps, mounts slowly, shows stale rows, or needs chat or scroll anchoring."
 ---
 
 # Legend List Best Practices

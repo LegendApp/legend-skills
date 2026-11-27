@@ -1,11 +1,12 @@
 ---
 name: commit-confirm
-description: "Use only for explicit commit-confirm invocation: propose whole-tree commits and wait for go."
+description: "Propose commit groups for the whole working tree, then commit after go. Requires commit."
+disable-model-invocation: true
 ---
 
 # Commit Confirm
 
-Use this wrapper only after the explicit opt-in described in the frontmatter. A normal approval-first commit request does not opt in to this skill or its whole-working-tree default.
+Run this wrapper only when the user invokes it by name. An approval-first commit request without that name uses `$commit` plan mode and its default scope.
 
 Use this skill to run `$commit` in approval-first mode, defaulting to the whole working tree.
 
