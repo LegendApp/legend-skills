@@ -6,8 +6,6 @@ disable-model-invocation: true
 
 # Commit Confirm
 
-Run this wrapper only when the user invokes it by name. An approval-first commit request without that name uses `$commit` plan mode and its default scope.
-
 Use this skill to run `$commit` in approval-first mode, defaulting to the whole working tree.
 
 Before starting, load and follow `$commit`. This skill overrides its default scope and approval behavior; `$commit` owns working-tree inspection, grouping, message style, staging, committing, and reporting.
