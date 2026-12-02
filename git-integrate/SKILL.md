@@ -1,6 +1,7 @@
 ---
 name: git-integrate
-description: "Run or resume a requested rebase, merge, cherry-pick, or revert while preserving intended history and unrelated work."
+description: "Use when starting or resuming a git rebase, merge, cherry-pick, or revert while preserving intended history and unrelated work."
+argument-hint: "[rebase|merge|cherry-pick|revert] [target]"
 ---
 
 # Git Integrate

@@ -1,6 +1,6 @@
 ---
 name: react-coding-style
-description: "Implement or review React UI with narrow subscriptions, stable identities, and correct Hook semantics."
+description: "Use when writing or reviewing React UI with narrow subscriptions, stable identities, and correct Hook semantics, or fixing excess re-renders."
 ---
 
 # React Coding Style

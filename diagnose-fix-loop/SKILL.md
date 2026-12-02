@@ -1,6 +1,7 @@
 ---
 name: diagnose-fix-loop
 description: "Use only when explicitly asked to run diagnose-fix-loop: repeat diagnosis, scoped fixes, and verification."
+disable-model-invocation: true
 ---
 
 # Diagnose Fix Loop

@@ -1,6 +1,6 @@
 ---
 name: commit
-description: "Commit the requested task changes, or plan their commits when review is requested. Include the whole tree only when explicitly asked."
+description: "Use to commit this task's changes in logical groups or when asked to split changes into commits, or plan the commits when review is requested; include the whole tree only on an explicit commit-all request."
 ---
 
 # Commit

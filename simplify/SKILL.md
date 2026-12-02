@@ -1,6 +1,6 @@
 ---
 name: simplify
-description: "Simplify the requested code or diff while preserving behavior and meaningful coverage."
+description: "Use to simplify the requested code or diff while preserving behavior and meaningful coverage."
 ---
 
 # Simplify

@@ -1,6 +1,6 @@
 ---
 name: legend-state-best-practices
-description: "Implement or audit @legendapp/state ownership, subscriptions, persistence, and sync."
+description: "Use when building, auditing, or fixing @legendapp/state code, or work moves React state into observables, narrows subscriptions, or adds persistence or sync."
 ---
 
 # Legend State Best Practices
